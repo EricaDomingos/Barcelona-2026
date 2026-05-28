@@ -141,6 +141,72 @@ body{font-family:'Poppins',sans-serif;background:#0a0a0a;color:#fff;overflow:hid
 
 /* ── NAV ── */
 .nav{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:rgba(0,0,0,.6);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.14);border-radius:50px;padding:8px 20px;z-index:100;}
+
+/* ══════════════════════════════
+   MOBILE RESPONSIVE
+══════════════════════════════ */
+@media(max-width:768px){
+  .slide{padding:20px 18px 80px;overflow-y:auto;height:100vh;justify-content:flex-start;padding-top:30px;}
+  .slide-title{font-size:1.15rem;margin-bottom:14px;}
+
+  /* Cover */
+  #s1 h1{font-size:1.9rem;}
+  #s1 .sub{font-size:.85rem;margin-bottom:18px;}
+  #s1 .badge{font-size:.65rem;padding:6px 16px;letter-spacing:1.5px;margin-bottom:14px;}
+  .chip{font-size:.72rem;padding:6px 13px;}
+  .info-row{gap:8px;}
+
+  /* Flights */
+  .flight-hero{flex-direction:column;gap:14px;}
+  .flight-main{padding:20px 18px;}
+  .flight-side{width:100%;}
+  .airline-name{font-size:1.1rem;}
+  .airport .iata{font-size:1.8rem;}
+  .flight-details-row{flex-wrap:wrap;gap:8px;}
+  .fd-box{min-width:calc(50% - 4px);}
+  .route-display{gap:10px;}
+  .route-line .arrow{font-size:1rem;}
+  .flight-main .selected-badge{font-size:.68rem;padding:4px 14px;}
+
+  /* Train */
+  .train-layout{flex-direction:column;gap:14px;}
+  .train-summary{width:100%;}
+  .step{gap:8px;}
+  .step-info{font-size:.76rem;}
+
+  /* Airbnb */
+  #s5 > div[style]{grid-template-columns:1fr !important;}
+
+  /* Map */
+  #s6 .map-wrap{gap:8px;}
+  #s6 .map-svg-box svg{width:100%;height:auto;}
+  #s6 .map-legend-row{grid-template-columns:1fr 1fr;gap:6px;}
+  .map-leg-item{font-size:.66rem;padding:5px 8px;}
+
+  /* Attractions */
+  .att-grid{grid-template-columns:1fr 1fr;gap:10px;}
+  .att-card{padding:12px;}
+  .att-card .att-icon{font-size:1.4rem;}
+  .att-card h4{font-size:.78rem;}
+  .att-card p{font-size:.68rem;}
+
+  /* Costs */
+  .cost-table td{padding:9px 10px;font-size:.8rem;}
+  .cost-table tr.total td{font-size:1rem;}
+  .cost-tip{font-size:.76rem;padding:9px 13px;}
+
+  /* Vote */
+  .vote-grid{grid-template-columns:1fr;gap:10px;}
+  .vote-item{padding:14px;}
+  .v-text h4{font-size:.82rem;}
+  .v-text p{font-size:.72rem;}
+  #s9 .cta{font-size:.85rem;padding:11px 24px;margin-top:14px;}
+
+  /* Nav */
+  .nav{bottom:12px;padding:6px 14px;gap:9px;}
+  .nav button{width:30px;height:30px;font-size:.9rem;}
+  .slide-counter{font-size:.65rem;}
+}
 .nav button{background:rgba(255,204,0,.2);border:1px solid #ffcc00;color:#ffcc00;width:34px;height:34px;border-radius:50%;font-size:1rem;cursor:pointer;transition:all .2s;}
 .nav button:hover{background:#ffcc00;color:#000;}
 .nav button:disabled{opacity:.3;cursor:default;}
